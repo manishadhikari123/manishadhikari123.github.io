@@ -1,0 +1,1698 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   ROOT COLORS
+========================= */
+:root {
+    --dark: #0f172a;
+    --dark-2: #1e293b;
+    --teal: #38bdf8;
+    --light: #f8fafc;
+    --text: #e2e8f0;
+    --muted: #cbd5e1;
+    --card: rgba(255, 255, 255, 0.08);
+    --border: rgba(255, 255, 255, 0.12);
+}
+
+/* =========================
+   GLOBAL
+========================= */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--dark);
+    color: var(--light);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================
+   HEADER / NAVBAR
+========================= */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--teal);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.nav-links li a {
+    color: var(--light);
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: var(--teal);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    background-image: url("images/home-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 20px 80px;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(15, 23, 42, 0.68),
+        rgba(15, 23, 42, 0.68)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+.hero-tag {
+    color: #b6f3ff;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.hero-subtitle {
+    font-size: 24px;
+    color: #f8fafc;
+    margin-bottom: 18px;
+    font-weight: 500;
+}
+
+.hero-description {
+    font-size: 18px;
+    color: #e2e8f0;
+    max-width: 720px;
+    margin: 0 auto 32px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn {
+    display: inline-block;
+    background-color: var(--teal);
+    color: #0f172a;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #7dd3fc;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    margin-top: 10px;
+}
+
+/* =========================
+   CONTENT SECTIONS
+========================= */
+.content-section {
+    padding: 100px 20px;
+    background-color: var(--dark);
+}
+
+.alt-section {
+    background-color: var(--dark-2);
+}
+
+.content-section h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 18px;
+}
+
+.section-tag {
+    text-align: center;
+    color: var(--teal);
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.section-text {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-text p {
+    color: var(--muted);
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+/* =========================
+   CARD GRID
+========================= */
+.card-grid {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px;
+    text-align: left;
+    backdrop-filter: blur(4px);
+}
+
+.card h3 {
+    color: var(--teal);
+    margin-bottom: 14px;
+    font-size: 24px;
+}
+
+.card p {
+    color: var(--text);
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.content-section .btn {
+    display: table;
+    margin: 10px auto 0;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background-color: #0b1120;
+    text-align: center;
+    padding: 24px 15px;
+    color: #94a3b8;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 992px) {
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .hero-subtitle {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 768px) {
+    html {
+        scroll-padding-top: 130px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .hero {
+        min-height: 90vh;
+        padding: 140px 20px 70px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .content-section {
+        padding: 80px 18px;
+    }
+
+    .content-section h2 {
+        font-size: 32px;
+    }
+
+    .section-text p {
+        font-size: 16px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .card {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-tag {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-subtitle {
+        font-size: 17px;
+    }
+
+    .btn {
+        padding: 12px 22px;
+        font-size: 14px;
+    }
+}
+
+/* ------------------------------------------------------
+------------------------------------------------------------------
+--------------------------------------------------------------- */
+
+
+/* ==================================
+   DETAILED EDUCATION PAGE
+================================== */
+
+
+/* Highlight active navigation link */
+
+
+/* =========================================
+   EDUCATION PAGE - COMPLETE DESIGN
+========================================= */
+
+
+/* =========================================
+   ACTIVE NAVIGATION LINK
+========================================= */
+
+.nav-links li a.active-link {
+    color: var(--teal);
+    border-bottom: 2px solid var(--teal);
+    padding-bottom: 6px;
+}
+
+
+/* =========================================
+   EDUCATION PAGE INTRODUCTION
+========================================= */
+
+.page-intro {
+    padding: 60px 20px 50px;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #24364e
+    );
+}
+
+.page-intro h1 {
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+.page-intro > p:not(.section-tag) {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 16px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   EDUCATION NAVIGATION BUTTONS
+========================================= */
+
+.education-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.education-navigation a {
+    display: inline-block;
+    color: var(--teal);
+    border: 1px solid var(--teal);
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.education-navigation a:hover {
+    background-color: var(--teal);
+    color: var(--dark);
+}
+
+
+/* =========================================
+   UNIVERSITY SECTIONS
+========================================= */
+
+.university-section {
+    padding: 60px 20px;
+    border-top: 1px solid var(--border);
+}
+
+.university-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.university-section .section-tag {
+    text-align: left;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.university-container h2 {
+    font-size: clamp(26px, 3vw, 34px);
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.degree-title {
+    color: var(--teal);
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.university-location {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   UNIVERSITY PHOTOGRAPHS
+========================================= */
+
+.university-photo {
+    width: 100%;
+    max-width: 750px;
+    aspect-ratio: 16 / 7;
+
+    margin: 0 auto 30px;
+
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: var(--dark-2);
+
+    border: 1px solid var(--border);
+}
+
+.university-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =========================================
+   UNIVERSITY INFORMATION CARDS
+========================================= */
+
+.university-details {
+    display: grid;
+
+    grid-template-columns: repeat(
+        2,
+        minmax(0, 1fr)
+    );
+
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.detail-card {
+    padding: 22px;
+
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    overflow-wrap: break-word;
+}
+
+.detail-card h3 {
+    color: var(--teal);
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 14px;
+}
+
+.detail-card p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 14px;
+}
+
+.detail-card p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   ACADEMIC LEARNING AREAS
+========================================= */
+
+.learning-list {
+    padding-left: 20px;
+}
+
+.learning-list li {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+    padding: 5px 0;
+}
+
+.learning-list li::marker {
+    color: var(--teal);
+}
+
+
+/* =========================================
+   UNIVERSITY WEBSITE BUTTON
+========================================= */
+
+.university-container > .btn {
+    display: inline-block;
+    padding: 12px 22px;
+    font-size: 14px;
+    border-radius: 7px;
+
+    transition: none;
+}
+
+.university-container > .btn:hover {
+    transform: none;
+}
+
+
+/* =========================================
+   EDUCATIONAL PHILOSOPHY
+========================================= */
+
+.education-reflection {
+    padding: 60px 20px;
+
+    background-color: var(--dark);
+    text-align: center;
+
+    border-top: 1px solid var(--border);
+}
+
+.education-reflection h2 {
+    font-size: clamp(26px, 4vw, 36px);
+    margin-bottom: 22px;
+    line-height: 1.3;
+}
+
+.education-reflection > p:not(.section-tag) {
+    max-width: 700px;
+    margin: 0 auto 18px;
+
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.education-reflection .btn {
+    margin-top: 15px;
+    padding: 12px 24px;
+
+    transition: none;
+}
+
+.education-reflection .btn:hover {
+    transform: none;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 992px) {
+
+    .university-container {
+        max-width: 800px;
+    }
+
+    .university-section {
+        padding: 50px 30px;
+    }
+
+    .university-photo {
+        max-width: 680px;
+    }
+
+    .university-details {
+        gap: 16px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .page-intro {
+        padding: 45px 20px;
+    }
+
+    .page-intro h1 {
+        font-size: 32px;
+    }
+
+    .page-intro > p:not(.section-tag) {
+        font-size: 15px;
+    }
+
+    .university-section {
+        padding: 40px 20px;
+    }
+
+    .university-container {
+        max-width: 100%;
+    }
+
+    .university-container h2 {
+        font-size: 28px;
+    }
+
+    .degree-title {
+        font-size: 17px;
+    }
+
+    .university-location {
+        font-size: 13px;
+    }
+
+    .university-photo {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        margin-bottom: 25px;
+    }
+
+    .university-details {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .detail-card {
+        padding: 20px;
+    }
+
+    .detail-card h3 {
+        font-size: 19px;
+    }
+
+    .detail-card p {
+        font-size: 15px;
+    }
+
+    .education-reflection {
+        padding: 45px 20px;
+    }
+
+    .education-reflection > p:not(.section-tag) {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE DEVICES
+========================================= */
+
+@media (max-width: 480px) {
+
+    .page-intro {
+        padding: 35px 16px;
+    }
+
+    .page-intro h1 {
+        font-size: 28px;
+    }
+
+    .education-navigation {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .education-navigation a {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+
+    .university-section {
+        padding: 35px 16px;
+    }
+
+    .university-container h2 {
+        font-size: 25px;
+    }
+
+    .degree-title {
+        font-size: 16px;
+    }
+
+    .university-photo {
+        aspect-ratio: 16 / 9;
+        border-radius: 8px;
+    }
+
+    .detail-card {
+        padding: 18px;
+    }
+
+    .detail-card h3 {
+        font-size: 18px;
+    }
+
+    .learning-list li {
+        font-size: 14px;
+    }
+
+    .education-reflection h2 {
+        font-size: 28px;
+    }
+
+}
+/* -----------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------*/
+
+
+
+
+/* =========================================
+   INTERESTS PAGE - COMPLETE CSS
+========================================= */
+
+.interest-section {
+    padding: 60px 20px;
+    background-color: var(--dark);
+    border-top: 1px solid var(--border);
+}
+
+.interest-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+
+/* Academic interest cards */
+
+.interest-item {
+    display: grid;
+    grid-template-columns: 60px minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+    margin-bottom: 22px;
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.interest-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--teal);
+    background-color: var(--dark-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.interest-category {
+    display: block;
+    color: var(--teal);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.interest-content h2 {
+    font-size: 25px;
+    line-height: 1.4;
+    margin-bottom: 16px;
+    color: var(--light);
+}
+
+.interest-content p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--muted);
+    margin-bottom: 15px;
+    overflow-wrap: break-word;
+}
+
+
+/* Topic tags */
+
+.interest-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.interest-tags span {
+    display: inline-block;
+    padding: 6px 12px;
+    font-size: 12px;
+    color: var(--teal);
+    background-color: var(--dark-2);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+}
+
+
+/* =========================================
+   SPORTS AND ENTERTAINMENT
+========================================= */
+
+.entertainment-section {
+    background-color: var(--dark-2);
+}
+
+.entertainment-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.entertainment-intro h2 {
+    font-size: clamp(28px, 4vw, 38px);
+    margin-bottom: 20px;
+}
+
+.entertainment-intro > p:not(.section-tag) {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+
+/* Sports cards */
+
+.sports-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.sport-card {
+    background-color: var(--dark);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    text-align: center;
+}
+
+.sport-icon {
+    display: block;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.sport-card h3 {
+    color: var(--teal);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.sport-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.sport-card:last-child {
+    grid-column: 1 / -1;
+}
+
+
+/* =========================================
+   SHARED INTERESTS AND CONVERSATIONS
+========================================= */
+
+.friendship-box {
+    background-color: var(--dark);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--teal);
+    border-radius: 12px;
+    padding: 35px;
+    margin-top: 40px;
+}
+
+.friendship-box .section-tag {
+    text-align: left;
+}
+
+.friendship-box h3 {
+    font-size: 28px;
+    line-height: 1.4;
+    color: var(--light);
+    margin-bottom: 20px;
+}
+
+.friendship-box p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   PERSONAL PHILOSOPHY
+========================================= */
+
+.interest-reflection {
+    background-color: var(--dark);
+    text-align: center;
+    padding: 60px 20px;
+    border-top: 1px solid var(--border);
+}
+
+.interest-reflection h2 {
+    font-size: clamp(26px, 4vw, 36px);
+    line-height: 1.4;
+    margin-bottom: 22px;
+}
+
+.interest-reflection > p:not(.section-tag) {
+    max-width: 700px;
+    margin: 0 auto 20px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.interest-reflection .btn {
+    margin-top: 15px;
+    transition: none;
+}
+
+.interest-reflection .btn:hover {
+    transform: none;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 992px) {
+
+    .interest-container {
+        max-width: 800px;
+    }
+
+    .interest-item {
+        padding: 25px;
+        gap: 20px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .interest-section {
+        padding: 40px 20px;
+    }
+
+    .interest-item {
+        grid-template-columns: 45px minmax(0, 1fr);
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .interest-number {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+
+    .interest-content h2 {
+        font-size: 22px;
+    }
+
+    .sport-card {
+        padding: 22px;
+    }
+
+    .friendship-box {
+        padding: 25px;
+    }
+
+    .interest-reflection {
+        padding: 45px 20px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .sports-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .sport-icon {
+        font-size: 34px;
+    }
+
+    .friendship-box h3 {
+        font-size: 24px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .interest-section {
+        padding: 30px 16px;
+    }
+
+    .interest-item {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .interest-content h2 {
+        font-size: 21px;
+    }
+
+    .interest-category {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .interest-tags span {
+        font-size: 11px;
+        padding: 5px 10px;
+    }
+
+    .friendship-box {
+        padding: 20px;
+    }
+
+    .interest-reflection > p:not(.section-tag) {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================================
+   HOME PAGE - UPDATED INTERESTS SECTION
+========================================= */
+
+.home-interest-description {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.home-interest-heading {
+    text-align: center;
+    color: var(--light);
+    font-size: 26px;
+    margin: 45px 0 20px;
+}
+
+
+/* Sports and entertainment grid */
+
+.home-sports-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto 45px;
+}
+
+
+/* Individual sports cards */
+
+.home-sport-card {
+    background-color: var(--dark);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px 12px;
+    text-align: center;
+}
+
+.home-sport-card span {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.home-sport-card h4 {
+    color: var(--teal);
+    font-size: 16px;
+}
+
+.home-sport-card:hover {
+    border-color: var(--teal);
+}
+
+
+/* Shared interests message */
+
+.home-friendship {
+    max-width: 750px;
+    margin: 45px auto 25px;
+    padding: 30px;
+    text-align: center;
+    background-color: var(--dark);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.home-friendship h3 {
+    color: var(--teal);
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.home-friendship p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* Tablet responsiveness */
+
+@media (max-width: 992px) {
+
+    .home-sports-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    .home-sports-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .home-sport-card {
+        padding: 20px 10px;
+    }
+
+    .home-sport-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .home-sport-card span {
+        font-size: 32px;
+    }
+
+    .home-interest-heading {
+        font-size: 22px;
+    }
+
+    .home-friendship {
+        padding: 22px;
+    }
+
+    .home-friendship h3 {
+        font-size: 22px;
+    }
+
+    .home-interest-description,
+    .home-friendship p {
+        font-size: 15px;
+    }
+
+}
+
+/* -----------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------*/
+
+
+
+
+/*
+
+
+/* =========================================
+   CONTACT AND SOCIAL MEDIA SECTION
+========================================= */
+
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+    max-width: 750px;
+    margin: 40px auto;
+}
+
+.social-card {
+    display: block;
+    text-align: center;
+    padding: 30px 15px;
+    background-color: var(--dark-2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--light);
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    border-radius: 15px;
+    font-size: 38px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Facebook */
+
+.facebook .social-icon {
+    background-color: #1877f2;
+}
+
+.facebook:hover {
+    border-color: #1877f2;
+}
+
+/* Instagram */
+
+.instagram .social-icon {
+    background: linear-gradient(
+        135deg,
+        #833ab4,
+        #e1306c,
+        #f77737
+    );
+}
+
+.instagram:hover {
+    border-color: #e1306c;
+}
+
+/* Gmail */
+
+.gmail .social-icon {
+    background-color: #ea4335;
+}
+
+.gmail:hover {
+    border-color: #ea4335;
+}
+
+/* Social media headings */
+
+.social-card h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+    color: var(--light);
+}
+
+.social-card p {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* Contact quote */
+
+.contact-quote {
+    max-width: 650px;
+    margin: 30px auto;
+    text-align: center;
+    font-size: 18px;
+    font-style: italic;
+    color: var(--muted);
+}
+
+/* Keyboard accessibility */
+
+.social-card:focus-visible {
+    outline: 2px solid var(--teal);
+    outline-offset: 4px;
+}
+
+/* Tablet and mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    .social-grid {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+        gap: 15px;
+    }
+
+    .social-card {
+        padding: 22px;
+    }
+
+    .social-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 30px;
+    }
+
+    .contact-quote {
+        font-size: 16px;
+    }
+
+}
+
+
+/* -----------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------*/
+
+
+
+
+/*
+
+/* =========================================
+   DARK AND LIGHT MODE
+========================================= */
+
+
+/* =========================================
+   DARK AND LIGHT MODE - UPDATED
+========================================= */
+
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background-color: var(--dark-2);
+    color: var(--light);
+    font-size: 20px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid var(--teal);
+    outline-offset: 4px;
+}
+
+
+/* Light theme color variables */
+
+html[data-theme="light"] {
+    --dark: #ffffff;
+    --dark-2: #f1f5f9;
+    --teal: #0369a1;
+    --light: #0f172a;
+    --text: #334155;
+    --muted: #475569;
+    --card: #ffffff;
+    --border: #cbd5e1;
+}
+
+
+/* Main website background */
+
+html[data-theme="light"] body {
+    background-color: #ffffff;
+    color: #0f172a;
+}
+
+
+/* Navigation bar */
+
+html[data-theme="light"] header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+html[data-theme="light"] .nav-links li a {
+    color: #334155;
+}
+
+html[data-theme="light"] .nav-links li a:hover,
+html[data-theme="light"] .nav-links li a.active-link {
+    color: #0369a1;
+}
+
+
+/* Home page sections */
+
+html[data-theme="light"] .content-section {
+    background-color: #ffffff;
+    color: #0f172a;
+}
+
+html[data-theme="light"] .alt-section {
+    background-color: #f1f5f9;
+}
+
+
+/* Education and Interests introduction */
+
+html[data-theme="light"] .page-intro {
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #e0f2fe
+    );
+
+    color: #0f172a;
+}
+
+
+/* Information cards */
+
+html[data-theme="light"] .card,
+html[data-theme="light"] .detail-card,
+html[data-theme="light"] .interest-item,
+html[data-theme="light"] .sport-card,
+html[data-theme="light"] .home-sport-card,
+html[data-theme="light"] .social-card,
+html[data-theme="light"] .friendship-box,
+html[data-theme="light"] .home-friendship {
+    background-color: #ffffff;
+    border-color: #cbd5e1;
+    color: #0f172a;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+
+/* Buttons */
+
+html[data-theme="light"] .btn {
+    background-color: #0369a1;
+    color: #ffffff;
+}
+
+html[data-theme="light"] .btn:hover {
+    background-color: #075985;
+}
+
+
+/* Keep the coffee background photograph */
+
+html[data-theme="light"] .hero-overlay {
+    background: rgba(15, 23, 42, 0.45);
+}
+
+html[data-theme="light"] .hero h1,
+html[data-theme="light"] .hero-subtitle {
+    color: #ffffff;
+}
+
+html[data-theme="light"] .hero-description {
+    color: #f1f5f9;
+}
+
+
+/* Footer */
+
+html[data-theme="light"] footer {
+    background-color: #e2e8f0;
+    color: #475569;
+    border-top: 1px solid #cbd5e1;
+}
+
+
+/* Mobile compatibility */
+
+@media (max-width: 768px) {
+
+    .theme-toggle {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+
+}
+
+
+
+/* =========================================
+   MOBILE NAVIGATION MENU
+========================================= */
+
+/* Hide hamburger button on desktop */
+
+.menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    background-color: var(--dark-2);
+    color: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.menu-toggle:focus-visible {
+    outline: 2px solid var(--teal);
+    outline-offset: 4px;
+}
+
+
+/* Mobile and tablet navigation */
+
+@media (max-width: 768px) {
+
+    html {
+        scroll-padding-top: 85px;
+    }
+
+    .navbar {
+        position: relative;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 92%;
+        gap: 10px;
+        padding: 12px 0;
+    }
+
+    .logo {
+        font-size: 23px;
+        margin-right: auto;
+    }
+
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        background-color: var(--dark);
+        border: 1px solid var(--border);
+        border-radius: 0 0 10px 10px;
+
+        padding: 15px;
+        gap: 0;
+
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links li:last-child {
+        border-bottom: none;
+    }
+
+    .nav-links li a {
+        display: block;
+        padding: 14px 10px;
+        font-size: 16px;
+        text-align: left;
+    }
+
+    .theme-toggle {
+        flex-shrink: 0;
+    }
+}
+
+
+/* Very small mobile devices */
+
+@media (max-width: 360px) {
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .theme-toggle,
+    .menu-toggle {
+        width: 35px;
+        height: 35px;
+    }
+
+}
